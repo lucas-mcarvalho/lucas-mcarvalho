@@ -1,89 +1,117 @@
-<h1 align="center">Lucas Monteiro</h1>
+<img width="100%" alt="Lucas Monteiro" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:3d59a1,100:bb9af7&height=200&section=header&text=Lucas%20Monteiro&fontSize=52&fontColor=c0caf5&fontAlignY=36&desc=Desenvolvedor%20Backend%20%C2%B7%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%E2%80%94%20UFT&descSize=17&descAlignY=58&animation=fadeIn" />
 
 <p align="center">
-  <strong>Desenvolvedor Backend</strong> &middot; Estudante de Ciência da Computação — UFT
+  <img alt="Digitando" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=560&lines=APIs+REST+com+Java+%2B+Spring+Boot;Aplica%C3%A7%C3%B5es+full-stack+com+React+%2B+TypeScript;Apps+Android+com+Kotlin+e+Jetpack+Compose;Self-hosting+com+Docker+e+PostgreSQL" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lucas-monteiro-130429266/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:SEU-EMAIL@exemplo.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/lucas-monteiro-130429266/"><img src="https://img.shields.io/badge/LinkedIn-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" /></a>
+  <a href="https://github.com/lucas-mcarvalho?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-1a1b26?style=for-the-badge&logo=github&logoColor=bb9af7" alt="Repositórios" /></a>
+  <a href="https://timerbook.com.br"><img src="https://img.shields.io/badge/TimerBook-1a1b26?style=for-the-badge&logo=googlechrome&logoColor=9ece6a" alt="TimerBook" /></a>
+  <img src="https://komarev.com/ghpvc/?username=lucas-mcarvalho&label=visitas&color=3d59a1&style=for-the-badge" alt="Visitas ao perfil" />
 </p>
 
 ---
 
-## Sobre mim
+## 👨‍💻 Sobre mim
 
-Sou **Lucas Monteiro**, curso Ciência da Computação na Universidade Federal do Tocantins (**UFT**).
+Sou **Lucas Monteiro**, estudante de Ciência da Computação na Universidade Federal do Tocantins (**UFT**).
 
-Tenho foco em desenvolvimento backend, modelagem de bancos de dados e construção de aplicações web. Gosto de entender como as tecnologias funcionam por trás das abstrações e estou sempre buscando evoluir em arquitetura de software e boas práticas de código.
+Meu foco é **desenvolvimento backend**: APIs, modelagem de dados e arquitetura de software. Gosto de entender como as coisas funcionam por baixo das abstrações e de levar projetos do zero até a produção, do banco de dados ao deploy em containers.
 
-- 🎓 Graduando em Ciência da Computação na UFT
-- 💻 Foco em desenvolvimento backend com **Java** e **Spring Boot**
-- 🐍 Também trabalho com **Python** e desenvolvimento web (HTML/CSS)
-- 🗄️ Experiência com bancos de dados relacionais e modelagem de dados
-- 🚀 Sempre desenvolvendo novos projetos e aprimorando minhas habilidades
+- 🎓 Graduando em Ciência da Computação na **UFT**
+- ☕ Backend com **Java 21** e **Spring Boot** (Security, Data JPA, Flyway)
+- ⚛️ Frontends em **React** + **TypeScript**, com Vite e Tailwind
+- 📱 Apps Android nativos com **Kotlin** e **Jetpack Compose**
+- 🐍 **Python** para ferramentas desktop, Django e trabalhos de cálculo numérico e IA
+- 🐳 **Docker**, **PostgreSQL** e **AWS** para colocar tudo no ar
+- 🐧 Uso Arch Linux com Hyprland no dia a dia
 
-## Tecnologias
-<img align="left" alt="Java" title="Java" width="30px" style="padding-right: 10px;" src="https://raw.githubusercontent.com/github/explore/5b3600551e122a3277c2c5368af2ad5725ffa9a1/topics/java/java.png" />
-<img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-<img align="left" alt="Spring Boot" title="Spring" width="30px" style="padding-right: 10px;" src="https://img.icons8.com/color/600/spring-logo.png" />
-<img align="left" alt="Git" title="Git" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-<img align="left" alt="HTML" title="HTML" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-<img align="left" alt="CSS" title="CSS" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+## 🛠️ Tecnologias
 
+<table align="center">
+  <tr>
+    <td align="center" width="140"><b>Backend</b></td>
+    <td><img height="40" alt="Java, Spring, Python, Django, PHP, Maven" src="https://skillicons.dev/icons?i=java,spring,py,django,php,maven&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img height="40" alt="TypeScript, React, JavaScript, Vite, Tailwind, HTML, CSS" src="https://skillicons.dev/icons?i=ts,react,js,vite,tailwind,html,css&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Mobile</b></td>
+    <td><img height="40" alt="Kotlin, Android Studio" src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Dados &amp; Infra</b></td>
+    <td><img height="40" alt="PostgreSQL, MongoDB, Docker, Nginx, AWS" src="https://skillicons.dev/icons?i=postgres,mongodb,docker,nginx,aws&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Ferramentas</b></td>
+    <td><img height="40" alt="Git, Linux, Arch, C" src="https://skillicons.dev/icons?i=git,linux,arch,c&theme=dark" /></td>
+  </tr>
+</table>
 
-<br clear="left" />
+## 🚀 Projetos em destaque
 
-## Projetos recentes
-
-### 🎬 [Streaming Platform](https://github.com/lucas-mcarvalho/Streaming_Platform)
-
-Plataforma de streaming full-stack para upload, organização e reprodução de filmes e séries pelo navegador. Catálogo responsivo com carrosséis, cadastro de usuários com autenticação JWT/OAuth2, gerenciamento de categorias, upload de vídeos e capas, e episódios múltiplos para séries.
-
-- **Backend:** Java 21, Spring Boot, Spring Security, Spring Data JPA, Flyway
-- **Frontend:** React 19, Vite
-- **Banco de dados:** PostgreSQL
-- **Infra & docs:** Docker, Docker Compose, Swagger/OpenAPI
-
-<a href="https://github.com/lucas-mcarvalho/Streaming_Platform">
-  <img alt="Streaming Platform" src="https://github-readme-stats.vercel.app/api/pin/?username=lucas-mcarvalho&repo=Streaming_Platform&theme=tokyonight&hide_border=true" />
-</a>
-
-### 📚 [TimerBook](https://github.com/lucas-mcarvalho/TimerBook_PS)
-
-Plataforma para organizar livros, acompanhar metas de leitura e transformar o progresso do usuário em estatísticas claras. Inclui biblioteca digital de PDFs, leitor integrado com controle de progresso, metas diárias e streaks, sistema de conquistas e um assistente de IA durante a leitura. Em produção em [timerbook.com.br](https://timerbook.com.br).
-
-- **Backend:** Java, Spring Boot, PostgreSQL
-- **Frontend:** React
-- **Serviços:** serviço de IA, landing page
-- **Infra:** Docker, Docker Compose, AWS
-
-<a href="https://github.com/lucas-mcarvalho/TimerBook_PS">
-  <img alt="TimerBook" src="https://github-readme-stats.vercel.app/api/pin/?username=lucas-mcarvalho&repo=TimerBook_PS&theme=tokyonight&hide_border=true" />
-</a>
-
-### 🔌 [API RESTful](https://github.com/lucas-mcarvalho/API_RESTFULL)
-
-API RESTful construída com Spring Boot, containerizada e pronta para deploy com Docker Compose. Usa Maven Wrapper para builds consistentes, dispensando instalação local de Java.
-
-- **Backend:** Java, Spring Boot, Maven
-- **Infra:** Docker, Docker Compose
-
-<a href="https://github.com/lucas-mcarvalho/API_RESTFULL">
-  <img alt="API RESTful" src="https://github-readme-stats.vercel.app/api/pin/?username=lucas-mcarvalho&repo=API_RESTFULL&theme=tokyonight&hide_border=true" />
-</a>
-
-## Estatísticas do GitHub
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎞️ <a href="https://github.com/lucas-mcarvalho/Streamhub">StreamHub</a></h3>
+      <p>Pesquisa, baixa, organiza e reproduz filmes, séries e animes numa única tela no estilo dos serviços de streaming. Catálogo via TMDB e AniList, com biblioteca separada por aba.</p>
+      <img height="30" alt="Java, Spring, TypeScript, React, Docker" src="https://skillicons.dev/icons?i=java,spring,ts,react,docker&theme=dark" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>📖 <a href="https://github.com/lucas-mcarvalho/mangaverse">MangaVerse</a></h3>
+      <p>Gerenciador self-hosted de mangás, manhwas e HQs: busca em várias fontes ao mesmo tempo, downloads em CBZ, leitor no navegador e monitoramento de novos capítulos.</p>
+      <img height="30" alt="Java, Spring, TypeScript, React, Tailwind, PostgreSQL, Docker" src="https://skillicons.dev/icons?i=java,spring,ts,react,tailwind,postgres,docker&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📚 <a href="https://github.com/lucas-mcarvalho/TimerBook_PS">TimerBook</a></h3>
+      <p>Organize livros, acompanhe metas de leitura e veja o progresso em estatísticas. Leitor de PDF integrado, streaks, conquistas e assistente de IA. Em produção em <a href="https://timerbook.com.br">timerbook.com.br</a>.</p>
+      <img height="30" alt="Java, Spring, React, PostgreSQL, Docker, AWS" src="https://skillicons.dev/icons?i=java,spring,react,postgres,docker,aws&theme=dark" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎬 <a href="https://github.com/lucas-mcarvalho/Streaming_Platform">Streaming Platform</a></h3>
+      <p>Plataforma full-stack para upload e reprodução de filmes e séries, com autenticação JWT/OAuth2, categorias, capas e múltiplos episódios. Documentada com Swagger/OpenAPI.</p>
+      <img height="30" alt="Java, Spring, React, PostgreSQL, Docker" src="https://skillicons.dev/icons?i=java,spring,react,postgres,docker&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📺 <a href="https://github.com/lucas-mcarvalho/Iptv">StreamHub IPTV</a></h3>
+      <p>Player web para listas IPTV (M3U, Xtream e portal Stalker/MAG) com filmes, séries e canais ao vivo, detalhes via TMDB, legendas e "continuar assistindo" sincronizado.</p>
+      <img height="30" alt="Java, Spring, TypeScript, React, Docker" src="https://skillicons.dev/icons?i=java,spring,ts,react,docker&theme=dark" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎵 <a href="https://github.com/lucas-mcarvalho/Music_Player">Música</a></h3>
+      <p>Player de música offline para Android, inspirado nos players nativos. Interface em Jetpack Compose e reprodução com Media3/ExoPlayer. <a href="https://github.com/lucas-mcarvalho/Music_Player/releases/latest">Baixe o APK</a>.</p>
+      <img height="30" alt="Kotlin, Android Studio" src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img height="180" alt="Estatísticas do GitHub de Lucas Monteiro" src="https://github-readme-stats.vercel.app/api?username=lucas-mcarvalho&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-mcarvalho&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&custom_title=Linguagens%20mais%20usadas" />
+  <sub>Outros projetos: <a href="https://github.com/lucas-mcarvalho/Comic_Library">Comic Library</a> (leitor de HQs em PySide6) · <a href="https://github.com/lucas-mcarvalho/API_RESTFULL">API RESTful</a> (Spring Boot + Docker) · <a href="https://github.com/lucas-mcarvalho/Dynamic_progamming_java">Programação Dinâmica</a> (PAA — UFT)</sub>
+</p>
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="320" alt="Visão geral das estatísticas do GitHub" src="https://raw.githubusercontent.com/lucas-mcarvalho/lucas-mcarvalho/output/stats-overview.svg" />
+  <img height="320" alt="Linguagens mais usadas" src="https://raw.githubusercontent.com/lucas-mcarvalho/lucas-mcarvalho/output/stats-languages.svg" />
 </p>
 
 <p align="center">
-  <img alt="Streak de contribuições" src="https://streak-stats.demolab.com?user=lucas-mcarvalho&theme=tokyonight&hide_border=true" />
+  <img width="880" alt="Contribuições por semana nos últimos 12 meses" src="https://raw.githubusercontent.com/lucas-mcarvalho/lucas-mcarvalho/output/stats-activity.svg" />
 </p>
 
 <p align="center">
-  <img alt="Animação da grade de contribuições" src="https://raw.githubusercontent.com/lucas-mcarvalho/lucas-mcarvalho/output/github-contribution-grid-snake-dark.svg" />
+  <img width="880" alt="Animação da cobrinha comendo a grade de contribuições" src="https://raw.githubusercontent.com/lucas-mcarvalho/lucas-mcarvalho/output/github-contribution-grid-snake-dark.svg" />
 </p>
+
+<p align="center"><sub>Cards gerados automaticamente duas vezes por dia por uma GitHub Action (<a href="scripts/stats.py">scripts/stats.py</a>).</sub></p>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:3d59a1,100:1a1b26&height=110&section=footer" />
