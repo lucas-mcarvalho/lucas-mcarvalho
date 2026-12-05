@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="268" viewBox="0 0 900 268" role="img" aria-label="Contribuições por semana">
+<title>Contribuições por semana</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#1a1b26"/><stop offset="100%" stop-color="#24283b"/>
+  </linearGradient>
+  <linearGradient id="acento" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#7aa2f7"/><stop offset="50%" stop-color="#bb9af7"/><stop offset="100%" stop-color="#7dcfff"/>
+  </linearGradient>
+</defs>
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+  .titulo { font-size: 17px; font-weight: 700; fill: #c0caf5; }
+  .sub { font-size: 12px; fill: #787c99; }
+  .rotulo { font-size: 12.5px; fill: #787c99; }
+  .valor { font-size: 21px; font-weight: 700; fill: #c0caf5; }
+  .pequeno { font-size: 11px; fill: #787c99; }
+  .lang { font-size: 12.5px; fill: #c0caf5; }
+  .pct { font-size: 12px; fill: #787c99; }
+  .surge { opacity: 0; animation: surgir .6s ease-out forwards; }
+  .cresce { transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); animation: crescer .8s ease-out forwards; }
+  .estica { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: esticar 1s ease-out forwards; }
+  @keyframes surgir { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes crescer { to { transform: scaleY(1); } }
+  @keyframes esticar { to { transform: scaleX(1); } }
+</style>
+<rect x="0.5" y="0.5" width="899" height="267" rx="12" fill="url(#bg)" stroke="#2f3549"/>
+<rect x="25" y="52" width="40" height="3" rx="1.5" fill="url(#acento)"/>
+<text x="25" y="38" class="titulo">Contribuições por semana</text>
+<text x="875" y="38" text-anchor="end" class="sub">últimos 12 meses</text>
+<line x1="45" y1="198.0" x2="875" y2="198.0" stroke="#2f3549" stroke-dasharray="0"/>
+<text x="37" y="202.0" text-anchor="end" class="pequeno">0</text>
+<line x1="45" y1="168.0" x2="875" y2="168.0" stroke="#2f3549" stroke-dasharray="3 4"/>
+<text x="37" y="172.0" text-anchor="end" class="pequeno">20</text>
+<line x1="45" y1="138.0" x2="875" y2="138.0" stroke="#2f3549" stroke-dasharray="3 4"/>
+<text x="37" y="142.0" text-anchor="end" class="pequeno">40</text>
+<line x1="45" y1="108.0" x2="875" y2="108.0" stroke="#2f3549" stroke-dasharray="3 4"/>
+<text x="37" y="112.0" text-anchor="end" class="pequeno">60</text>
+<line x1="45" y1="78.0" x2="875" y2="78.0" stroke="#2f3549" stroke-dasharray="3 4"/>
+<text x="37" y="82.0" text-anchor="end" class="pequeno">80</text>
+<defs><linearGradient id="barra" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#7aa2f7"/><stop offset="100%" stop-color="#bb9af7"/></linearGradient></defs>
+<text x="62.7" y="216" class="pequeno">dez</text>
+<text x="125.3" y="216" class="pequeno">jan</text>
+<rect class="cresce" style="animation-delay:72ms" x="141.0" y="195.0" width="11.7" height="3.0" rx="2" fill="url(#barra)"><title>Semana de 11/01/2026: 2</title></rect>
+<rect class="cresce" style="animation-delay:84ms" x="156.6" y="195.0" width="11.7" height="3.0" rx="2" fill="url(#barra)"><title>Semana de 18/01/2026: 2</title></rect>
+<rect class="cresce" style="animation-delay:108ms" x="187.9" y="184.5" width="11.7" height="13.5" rx="2" fill="url(#barra)"><title>Semana de 01/02/2026: 9</title></rect>
+<text x="187.9" y="216" class="pequeno">fev</text>
+<rect class="cresce" style="animation-delay:132ms" x="219.3" y="195.0" width="11.7" height="3.0" rx="2" fill="url(#barra)"><title>Semana de 15/02/2026: 2</title></rect>
+<text x="250.6" y="216" class="pequeno">mar</text>
+<rect class="cresce" style="animation-delay:168ms" x="266.2" y="187.5" width="11.7" height="10.5" rx="2" fill="url(#barra)"><title>Semana de 08/03/2026: 7</title></rect>
+<rect class="cresce" style="animation-delay:180ms" x="281.9" y="168.0" width="11.7" height="30.0" rx="2" fill="url(#barra)"><title>Semana de 15/03/2026: 20</title></rect>
+<rect class="cresce" style="animation-delay:192ms" x="297.6" y="172.5" width="11.7" height="25.5" rx="2" fill="url(#barra)"><title>Semana de 22/03/2026: 17</title></rect>
+<rect class="cresce" style="animation-delay:204ms" x="313.2" y="171.0" width="11.7" height="27.0" rx="2" fill="url(#barra)"><title>Semana de 29/03/2026: 18</title></rect>
+<rect class="cresce" style="animation-delay:216ms" x="328.9" y="156.0" width="11.7" height="42.0" rx="2" fill="url(#barra)"><title>Semana de 05/04/2026: 28</title></rect>
+<text x="328.9" y="216" class="pequeno">abr</text>
+<rect class="cresce" style="animation-delay:228ms" x="344.5" y="160.5" width="11.7" height="37.5" rx="2" fill="url(#barra)"><title>Semana de 12/04/2026: 25</title></rect>
+<rect class="cresce" style="animation-delay:240ms" x="360.2" y="168.0" width="11.7" height="30.0" rx="2" fill="url(#barra)"><title>Semana de 19/04/2026: 20</title></rect>
+<rect class="cresce" style="animation-delay:252ms" x="375.9" y="175.5" width="11.7" height="22.5" rx="2" fill="url(#barra)"><title>Semana de 26/04/2026: 15</title></rect>
+<rect class="cresce" style="animation-delay:264ms" x="391.5" y="162.0" width="11.7" height="36.0" rx="2" fill="url(#barra)"><title>Semana de 03/05/2026: 24</title></rect>
+<text x="391.5" y="216" class="pequeno">mai</text>
+<rect class="cresce" style="animation-delay:276ms" x="407.2" y="189.0" width="11.7" height="9.0" rx="2" fill="url(#barra)"><title>Semana de 10/05/2026: 6</title></rect>
+<rect class="cresce" style="animation-delay:288ms" x="422.8" y="162.0" width="11.7" height="36.0" rx="2" fill="url(#barra)"><title>Semana de 17/05/2026: 24</title></rect>
+<rect class="cresce" style="animation-delay:300ms" x="438.5" y="192.0" width="11.7" height="6.0" rx="2" fill="url(#barra)"><title>Semana de 24/05/2026: 4</title></rect>
+<rect class="cresce" style="animation-delay:312ms" x="454.2" y="175.5" width="11.7" height="22.5" rx="2" fill="url(#barra)"><title>Semana de 31/05/2026: 15</title></rect>
+<rect class="cresce" style="animation-delay:324ms" x="469.8" y="177.0" width="11.7" height="21.0" rx="2" fill="url(#barra)"><title>Semana de 07/06/2026: 14</title></rect>
+<text x="469.8" y="216" class="pequeno">jun</text>
+<rect class="cresce" style="animation-delay:336ms" x="485.5" y="186.0" width="11.7" height="12.0" rx="2" fill="url(#barra)"><title>Semana de 14/06/2026: 8</title></rect>
+<rect class="cresce" style="animation-delay:348ms" x="501.2" y="154.5" width="11.7" height="43.5" rx="2" fill="url(#barra)"><title>Semana de 21/06/2026: 29</title></rect>
+<rect class="cresce" style="animation-delay:360ms" x="516.8" y="187.5" width="11.7" height="10.5" rx="2" fill="url(#barra)"><title>Semana de 28/06/2026: 7</title></rect>
+<text x="532.5" y="216" class="pequeno">jul</text>
+<rect class="cresce" style="animation-delay:396ms" x="563.8" y="190.5" width="11.7" height="7.5" rx="2" fill="url(#barra)"><title>Semana de 19/07/2026: 5</title></rect>
+<rect class="cresce" style="animation-delay:408ms" x="579.5" y="195.0" width="11.7" height="3.0" rx="2" fill="url(#barra)"><title>Semana de 26/07/2026: 1</title></rect>
+<rect class="cresce" style="animation-delay:420ms" x="595.1" y="190.5" width="11.7" height="7.5" rx="2" fill="url(#barra)"><title>Semana de 02/08/2026: 5</title></rect>
+<text x="595.1" y="216" class="pequeno">ago</text>
+<rect class="cresce" style="animation-delay:444ms" x="626.4" y="195.0" width="11.7" height="3.0" rx="2" fill="url(#barra)"><title>Semana de 16/08/2026: 1</title></rect>
+<rect class="cresce" style="animation-delay:468ms" x="657.8" y="193.5" width="11.7" height="4.5" rx="2" fill="url(#barra)"><title>Semana de 30/08/2026: 3</title></rect>
+<rect class="cresce" style="animation-delay:480ms" x="673.4" y="189.0" width="11.7" height="9.0" rx="2" fill="url(#barra)"><title>Semana de 06/09/2026: 6</title></rect>
+<text x="673.4" y="216" class="pequeno">set</text>
+<rect class="cresce" style="animation-delay:492ms" x="689.1" y="195.0" width="11.7" height="3.0" rx="2" fill="url(#barra)"><title>Semana de 13/09/2026: 2</title></rect>
+<rect class="cresce" style="animation-delay:504ms" x="704.7" y="177.0" width="11.7" height="21.0" rx="2" fill="url(#barra)"><title>Semana de 20/09/2026: 14</title></rect>
+<rect class="cresce" style="animation-delay:516ms" x="720.4" y="195.0" width="11.7" height="3.0" rx="2" fill="url(#barra)"><title>Semana de 27/09/2026: 2</title></rect>
+<text x="736.1" y="216" class="pequeno">out</text>
+<rect class="cresce" style="animation-delay:540ms" x="751.7" y="187.5" width="11.7" height="10.5" rx="2" fill="url(#barra)"><title>Semana de 11/10/2026: 7</title></rect>
+<rect class="cresce" style="animation-delay:552ms" x="767.4" y="175.5" width="11.7" height="22.5" rx="2" fill="url(#barra)"><title>Semana de 18/10/2026: 15</title></rect>
+<rect class="cresce" style="animation-delay:564ms" x="783.0" y="163.5" width="11.7" height="34.5" rx="2" fill="url(#barra)"><title>Semana de 25/10/2026: 23</title></rect>
+<rect class="cresce" style="animation-delay:576ms" x="798.7" y="85.5" width="11.7" height="112.5" rx="2" fill="url(#barra)"><title>Semana de 01/11/2026: 75</title></rect>
+<text x="798.7" y="216" class="pequeno">nov</text>
+<rect class="cresce" style="animation-delay:588ms" x="814.4" y="192.0" width="11.7" height="6.0" rx="2" fill="url(#barra)"><title>Semana de 08/11/2026: 4</title></rect>
+<rect class="cresce" style="animation-delay:600ms" x="830.0" y="174.0" width="11.7" height="24.0" rx="2" fill="url(#barra)"><title>Semana de 15/11/2026: 16</title></rect>
+<rect class="cresce" style="animation-delay:612ms" x="845.7" y="156.0" width="11.7" height="42.0" rx="2" fill="url(#barra)"><title>Semana de 22/11/2026: 28</title></rect>
+<rect class="cresce" style="animation-delay:624ms" x="861.3" y="187.5" width="11.7" height="10.5" rx="2" fill="url(#barra)"><title>Semana de 29/11/2026: 7</title></rect>
+<circle cx="49" cy="242" r="4" fill="#7aa2f7"/>
+<text x="59" y="246" class="rotulo">510 contribuições</text>
+<circle cx="206.3" cy="242" r="4" fill="#bb9af7"/>
+<text x="216.3" y="246" class="rotulo">121 dias ativos</text>
+<circle cx="349.8" cy="242" r="4" fill="#7dcfff"/>
+<text x="359.8" y="246" class="rotulo">melhor dia: 32 em 02/11/2026</text>
+</svg>
