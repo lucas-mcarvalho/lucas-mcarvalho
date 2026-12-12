@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="475" height="320" viewBox="0 0 475 320" role="img" aria-label="Visão geral">
+<title>Visão geral</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#1a1b26"/><stop offset="100%" stop-color="#24283b"/>
+  </linearGradient>
+  <linearGradient id="acento" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#7aa2f7"/><stop offset="50%" stop-color="#bb9af7"/><stop offset="100%" stop-color="#7dcfff"/>
+  </linearGradient>
+</defs>
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+  .titulo { font-size: 17px; font-weight: 700; fill: #c0caf5; }
+  .sub { font-size: 12px; fill: #787c99; }
+  .rotulo { font-size: 12.5px; fill: #787c99; }
+  .valor { font-size: 21px; font-weight: 700; fill: #c0caf5; }
+  .pequeno { font-size: 11px; fill: #787c99; }
+  .lang { font-size: 12.5px; fill: #c0caf5; }
+  .pct { font-size: 12px; fill: #787c99; }
+  .surge { opacity: 0; animation: surgir .6s ease-out forwards; }
+  .cresce { transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); animation: crescer .8s ease-out forwards; }
+  .estica { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: esticar 1s ease-out forwards; }
+  @keyframes surgir { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes crescer { to { transform: scaleY(1); } }
+  @keyframes esticar { to { transform: scaleX(1); } }
+</style>
+<rect x="0.5" y="0.5" width="474" height="319" rx="12" fill="url(#bg)" stroke="#2f3549"/>
+<rect x="25" y="52" width="40" height="3" rx="1.5" fill="url(#acento)"/>
+<text x="25" y="38" class="titulo">Visão geral</text>
+<text x="450" y="38" text-anchor="end" class="sub">@lucas-mcarvalho</text>
+<g class="surge" style="animation-delay:0ms"><rect x="25" y="78" width="34" height="34" rx="9" fill="#7aa2f7" fill-opacity="0.13"/><path transform="translate(34 87)" fill="#7aa2f7" d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z"/><text x="71" y="92" class="rotulo">Contribuições (12 meses)</text><text x="71" y="114" class="valor">519</text></g>
+<g class="surge" style="animation-delay:90ms"><rect x="250" y="78" width="34" height="34" rx="9" fill="#bb9af7" fill-opacity="0.13"/><path transform="translate(259 87)" fill="#bb9af7" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/><text x="296" y="92" class="rotulo">Commits no total</text><text x="296" y="114" class="valor">823</text></g>
+<g class="surge" style="animation-delay:180ms"><rect x="25" y="136" width="34" height="34" rx="9" fill="#7dcfff" fill-opacity="0.13"/><path transform="translate(34 145)" fill="#7dcfff" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/><text x="71" y="150" class="rotulo">Repositórios públicos</text><text x="71" y="172" class="valor">39</text></g>
+<g class="surge" style="animation-delay:270ms"><rect x="250" y="136" width="34" height="34" rx="9" fill="#9ece6a" fill-opacity="0.13"/><path transform="translate(259 145)" fill="#9ece6a" d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/><text x="296" y="150" class="rotulo">Pull requests</text><text x="296" y="172" class="valor">134</text></g>
+<g class="surge" style="animation-delay:360ms"><rect x="25" y="194" width="34" height="34" rx="9" fill="#ff9e64" fill-opacity="0.13"/><path transform="translate(34 203)" fill="#ff9e64" d="M9.533.753V.752c.217 2.385 1.463 3.626 2.653 4.81C13.37 6.74 14.498 7.863 14.498 10c0 3.459-3.141 6-6.498 6-3.355 0-6.5-2.54-6.5-6 0-1.66.913-3.143 2.225-4.09.326-.235.79-.139.993.21.355.61.702 1.17 1.172 1.53C6.31 6.124 6.993 4.48 7.443 2.97c.257-.86.425-1.675.535-2.3.08-.448.546-.71.97-.524l.585.607ZM4.21 7.708c-.616.678-1.21 1.556-1.21 2.292 0 2.533 2.363 4.5 5 4.5 2.636 0 4.998-1.967 4.998-4.5 0-1.535-.73-2.304-1.866-3.428l-.084-.083c-.953-.94-2.11-2.08-2.663-3.94-.153.548-.334 1.13-.553 1.725-.534 1.448-1.316 2.98-2.494 3.83-.322.232-.776.172-1.028-.13-.04-.047-.074-.098-.1-.155Z"/><text x="71" y="208" class="rotulo">Sequência atual (dias)</text><text x="71" y="230" class="valor">2</text></g>
+<g class="surge" style="animation-delay:450ms"><rect x="250" y="194" width="34" height="34" rx="9" fill="#f7768e" fill-opacity="0.13"/><path transform="translate(259 203)" fill="#f7768e" d="M9.533.753V.752c.217 2.385 1.463 3.626 2.653 4.81C13.37 6.74 14.498 7.863 14.498 10c0 3.459-3.141 6-6.498 6-3.355 0-6.5-2.54-6.5-6 0-1.66.913-3.143 2.225-4.09.326-.235.79-.139.993.21.355.61.702 1.17 1.172 1.53C6.31 6.124 6.993 4.48 7.443 2.97c.257-.86.425-1.675.535-2.3.08-.448.546-.71.97-.524l.585.607ZM4.21 7.708c-.616.678-1.21 1.556-1.21 2.292 0 2.533 2.363 4.5 5 4.5 2.636 0 4.998-1.967 4.998-4.5 0-1.535-.73-2.304-1.866-3.428l-.084-.083c-.953-.94-2.11-2.08-2.663-3.94-.153.548-.334 1.13-.553 1.725-.534 1.448-1.316 2.98-2.494 3.83-.322.232-.776.172-1.028-.13-.04-.047-.074-.098-.1-.155Z"/><text x="296" y="208" class="rotulo">Maior sequência (dias)</text><text x="296" y="230" class="valor">9</text></g>
+<g class="surge" style="animation-delay:540ms"><rect x="25" y="252" width="34" height="34" rx="9" fill="#e0af68" fill-opacity="0.13"/><path transform="translate(34 261)" fill="#e0af68" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/><text x="71" y="266" class="rotulo">Estrelas recebidas</text><text x="71" y="288" class="valor">0</text></g>
+<g class="surge" style="animation-delay:630ms"><rect x="250" y="252" width="34" height="34" rx="9" fill="#7aa2f7" fill-opacity="0.13"/><path transform="translate(259 261)" fill="#7aa2f7" d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/><text x="296" y="266" class="rotulo">Seguidores</text><text x="296" y="288" class="valor">5</text></g>
+</svg>
